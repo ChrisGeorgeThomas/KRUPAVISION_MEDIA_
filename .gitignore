@@ -1,0 +1,10 @@
+# Temporary and backup files
+wordpress.zip
+*.tar.gz
+*.tmp
+*.log
+
+# Keep the specific archives for this "freeze"
+!wordpress.tar.gz
+!wordpress.sql
+!wp-config.php

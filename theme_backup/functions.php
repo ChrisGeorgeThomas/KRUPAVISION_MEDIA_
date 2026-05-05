@@ -56,10 +56,11 @@ class CL_Vimeo_Sync {
         $vimeo_url = rtrim( $vimeo_video->link, '/' );
         
         $existing = new WP_Query( array(
-            'post_type'      => 'aiovg_videos',
-            'post_status'    => 'any',
-            'posts_per_page' => 1,
-            'meta_query'     => array(
+            'post_type'        => 'aiovg_videos',
+            'post_status'      => 'any',
+            'posts_per_page'   => 1,
+            'suppress_filters' => true, // Crucial: Bypass language filters
+            'meta_query'       => array(
                 array(
                     'key'     => 'vimeo',
                     'value'   => array( $vimeo_url, $vimeo_url . '/' ),

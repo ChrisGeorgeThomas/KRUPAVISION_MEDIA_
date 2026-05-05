@@ -1,0 +1,88 @@
+/*
+Theme Name:  CAZE LABS
+Theme URI:   https://cazelabs.com
+Author:      CAZE LABS
+Author URI:  https://cazelabs.com
+Description: A Netflix-style Video Portal theme built with Tailwind CSS. Features a dark, cinematic UI with hero banners, video cards, category rows, and a custom video player.
+Version:     1.0.0
+Requires at least: 6.0
+Tested up to: 6.5
+Requires PHP: 8.0
+License:     GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: caze-labs
+Tags:        video, streaming, dark, entertainment, tailwind, custom-background, custom-logo, full-width-template, theme-options
+*/
+
+/*
+ * CAZE LABS — Base Styles
+ * All primary styling is handled via Tailwind CSS utility classes.
+ * This file satisfies WordPress theme requirements.
+ * Global resets and custom CSS variables are declared below.
+ */
+
+/* ─── Reset & Box Model ─── */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* ─── CSS Custom Properties ─── */
+:root {
+    --cl-black:       #0a0a0a;
+    --cl-surface:     #141414;
+    --cl-surface-alt: #1f1f1f;
+    --cl-accent:      #e50914;   /* Netflix-inspired primary red */
+    --cl-accent-hover:#f40612;
+    --cl-gold:        #f5c518;   /* IMDb-style rating gold */
+    --cl-text:        #e5e5e5;
+    --cl-text-muted:  #a3a3a3;
+    --cl-border:      rgba(255,255,255,0.08);
+    --cl-overlay:     rgba(0,0,0,0.65);
+    --cl-radius:      6px;
+    --cl-radius-lg:   12px;
+    --cl-transition:  all 0.25s ease;
+    --cl-font:        'Inter', 'Segoe UI', system-ui, sans-serif;
+}
+
+/* ─── Base ─── */
+html, body {
+    background-color: #0a0a0a !important;
+    color: var(--cl-text);
+    font-family: var(--cl-font);
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+}
+
+/* ─── Images ─── */
+img, video {
+    max-width: 100%;
+    display: block;
+}
+
+/* ─── Links ─── */
+a {
+    color: inherit;
+    text-decoration: none;
+    transition: var(--cl-transition);
+}
+
+a:hover {
+    color: var(--cl-accent);
+}
+
+/* ─── Focus Styles (Accessibility) ─── */
+:focus-visible {
+    outline: 2px solid var(--cl-accent);
+    outline-offset: 3px;
+}
+
+/* ─── Scrollbar Styling (Webkit) ─── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--cl-surface); }
+::-webkit-scrollbar-thumb { background: var(--cl-accent); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--cl-accent-hover); }

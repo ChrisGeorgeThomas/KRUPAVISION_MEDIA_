@@ -52,6 +52,7 @@ class CL_Vimeo_Sync {
         }
     }
 
+    private function import_video( $vimeo_video ) {
         $vimeo_url = rtrim( $vimeo_video->link, '/' );
         
         $existing = new WP_Query( array(
